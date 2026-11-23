@@ -1,6 +1,8 @@
 import pytest
 import gatekeeper_cdr
 
+import utils.transport
+import utils.session
 def test_sniff_format_payload_too_short():
     with pytest.raises(gatekeeper_cdr.GatekeeperError) as exc_info:
         gatekeeper_cdr.sniff_format(b"short")
